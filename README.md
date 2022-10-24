@@ -2,13 +2,33 @@
 
 2022-10-xx
 
+## INSTALL
+
+`Windows`では [Download-and-Install:-GIMP-resynthesizer-scm](./Download-and-Install:-GIMP-resynthesizer-scm)
+
+`Windows`で自前ビルドしたい人は`MSYS2`
+
+インストール方法は上流の resynthesizer に準じます。  
+`./autogen.sh && make && sudo make install`
+
+上流と違い、スクリプトファイルはスクリプトフォルダにインストールされます。
+
+`Heal Selection`を使うには最低限、
+* `resynthesizer`バイナリファイルがプラグインフォルダのどれかにあること
+* `plugin-heal-selection.scm`スクリプトファイルがスクリプトフォルダのどれかにあること
+
+その上でこの2つをGIMPが認識している必要があります。  
+
+## What is scm version
+
 2022年時点で
 * `python2` を廃止する linux distribution が増えている。  
   GIMP python-fu (python2) の先行きが不安。
 * `python2`が含まれているが`flatpak`版`GIMP`を導入したくない(日本語/ライブラリ依存関係/ディレクトリ仮想化のドキュメント不足/~ノウハウが蓄積するまで`flatpak`に近づきたくない~)
 
 https://github.com/bootchk/resynthesizer の `python-fu`部分を `script-fu`(`tiny-scheme language`) に書き換えるためのフォークです。
-~(先祖返りのようななにか)~
+~(先祖返りのようななにか)~  
+それだけのものだったはずが、多言語化を簡単にしたり`Windows`でのビルドを簡単にするために`.c`ファイルや`autotools`ファイルや`Makefile.*`にも手を入れてしまったもの。
 
 ## 進捗
 * **done**: Rewrite scripts from `python2` language to `script-fu` language
@@ -78,22 +98,6 @@ https://github.com/bootchk/resynthesizer の `python-fu`部分を `script-fu`(`t
     * 例: 家の画像とスパゲッティの画像を指定し、スパゲッティで描いた家を作る。  
     * `source of style`に指定した画像。その縮尺は結果に影響を及ぼす。
 
-# INSTALL
-
-`Windows`では [Download-and-Install:-GIMP-resynthesizer-scm](./Download-and-Install:-GIMP-resynthesizer-scm)
-
-`Windows`で自前ビルドしたい人は`MSYS2`
-
-インストール方法は上流の resynthesizer に準じます。  
-`./autogen.sh && make && sudo make install`
-
-上流と違い、スクリプトファイルはスクリプトフォルダにインストールされます。
-
-`Heal Selection`を使うには最低限、
-* `resynthesizer`バイナリファイルがプラグインフォルダのどれかにあること
-* `plugin-heal-selection.scm`スクリプトファイルがスクリプトフォルダのどれかにあること
-
-その上でこの2つをGIMPが認識している必要があります。  
 ### うまくいかない時
 #### 確認1: plug-ins folder
 `gimp -> Edit -> Preference -> Folders -> Plug-ins` の `Plug-in Folders`。  
