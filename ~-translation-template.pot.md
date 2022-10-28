@@ -1,3 +1,5 @@
+実例は https://github.com/itr-tert/gimp-resynthesizer-scm/tree/master/po
+
 ```pot
 # XXX translation of Resynthesizer plug-in for GIMP
 # Copyright (C) 2022 THE PACKAGE'S COPYRIGHT HOLDER
