@@ -39,7 +39,7 @@ https://github.com/bootchk/resynthesizer/commit/ecfc4e7eca2080580029a2d37407e852
 `C#`で書くか？(そこまで労力をかけるものではない気がする)  
 アンインストール機能欲しいが、インストール先が複数ある。  
 無印`resynthesizer`のアンインストール機能も欲しい。  
-```
+```javascript
 
 function main() {
 
