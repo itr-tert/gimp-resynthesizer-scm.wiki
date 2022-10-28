@@ -1,3 +1,4 @@
+```
 # XXX translation of Resynthesizer plug-in for GIMP
 # Copyright (C) 2022 THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
@@ -423,3 +424,4 @@ msgid ""
 "The output layer is empty. Does any selection have visible pixels in the "
 "active layer?"
 msgstr ""
+```
