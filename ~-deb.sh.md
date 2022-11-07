@@ -1,4 +1,4 @@
-```
+```bash
 #!/usr/bin/env bash
 
 PACKAGE_VERSION=1
