@@ -1,3 +1,4 @@
+```
 #!/usr/bin/env bash
 
 PACKAGE_VERSION=1
@@ -57,3 +58,4 @@ EOF
 }
 
 main
+```
