@@ -1,12 +1,13 @@
 # gimp resynthesizer without python
 
-2022-10-xx
+2022-10-xx, 2022-11-xx
 
 ![es menu](https://user-images.githubusercontent.com/98047095/197383700-87554472-7a1c-42cc-b30f-22474dd6f5a6.jpg)
 ![ja menu](https://user-images.githubusercontent.com/98047095/197383697-7e7bf259-8645-43e2-a85f-bdeea67b521b.jpg)
 ![ru menu](https://user-images.githubusercontent.com/98047095/197383695-face60c8-9757-4fbb-9a01-29f6a045ed44.jpg)
 ![pt_BR menu](https://user-images.githubusercontent.com/98047095/197383696-2d88ecb6-2dd4-4d67-a1cf-2d54d17f3e70.jpg)
 ![fr menu](https://user-images.githubusercontent.com/98047095/197383698-a9494f0a-f4a0-49c9-9220-2e0b759f570f.jpg)
+![tr](https://user-images.githubusercontent.com/98047095/202084273-4bd3fecb-3415-409a-91a5-6ba9b4d422fb.jpg)
 
 ## INSTALL
 
@@ -40,7 +41,8 @@ https://github.com/bootchk/resynthesizer の `python-fu`部分を `script-fu`(`t
 * **done**: Rewrite scripts from `python2` language to `script-fu` language
 * **done**: implementation for Internationalization
 * **about**: translation
-  * ja: Japanese: **done**
+  * ja: Japanese:日本語化: **done**
+  * tr: Turkish: **done**
   * es: Spanish: same progress as upstream resynthesizer.
   * pt_BR: Portuguese (Brazil): same progress as upstream resynthesizer.
   * ru: Russian: same progress as upstream resynthesizer.
